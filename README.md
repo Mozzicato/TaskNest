@@ -2,7 +2,8 @@
 
 A to-do list web app with user accounts. You can make lists, give items due dates, star the ones that matter, and tick them off. Your lists are the same on every device you sign in from.
 
-- **Live app:** _added after deploy_
+- **Live app:** https://tasknest-kappa-ebon.vercel.app
+- **Repository:** https://github.com/Mozzicato/TaskNest
 - **Test account:** given with the submission. It comes with three lists and a mix of done, open, overdue and upcoming items.
 
 ## What was built
