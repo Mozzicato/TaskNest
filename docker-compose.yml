@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: tasknest
+      POSTGRES_PASSWORD: tasknest
+      POSTGRES_DB: tasknest
+    ports:
+      - "5432:5432"
+    volumes:
+      - tasknest-data:/var/lib/postgresql/data
+
+volumes:
+  tasknest-data:

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#2f5d46" />
+    <title>Log in to Task Nest</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/onest.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="auth">
+    <section class="auth-art" aria-hidden="true">
+      <span class="brand brand-light">
+        <svg class="logo" viewBox="0 0 32 32">
+          <ellipse class="egg-a" cx="12" cy="14.5" rx="4.4" ry="5.6" />
+          <ellipse class="egg-b" cx="20.2" cy="13.8" rx="4.4" ry="5.6" />
+          <path class="nest" d="M3 17.5h26c-.6 6.4-6.2 10.5-13 10.5S3.6 23.9 3 17.5Z" />
+          <path class="weave" d="M6 21.2c6.4 1.9 13.6 1.9 20 0M8.6 24.6c4.6 1.2 10.2 1.2 14.8 0" />
+        </svg>
+        Task Nest
+      </span>
+      <p class="art-line">Every task in one place, waiting to be ticked off.</p>
+      <svg class="art-nest" viewBox="0 0 240 150">
+        <ellipse class="egg-a" cx="88" cy="66" rx="25" ry="32" />
+        <ellipse class="egg-b" cx="134" cy="60" rx="25" ry="32" />
+        <ellipse class="egg-c" cx="160" cy="76" rx="19" ry="24" />
+        <path class="nest" d="M22 82h196c-4 34-44 58-98 58S26 116 22 82Z" />
+        <path class="weave" d="M36 100c52 12 116 12 168 0M50 118c40 9 100 9 140 0" />
+      </svg>
+    </section>
+
+    <main class="auth-main">
+      <div class="auth-card">
+        <span class="brand auth-brand-sm">
+          <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+            <ellipse class="egg-a" cx="12" cy="14.5" rx="4.4" ry="5.6" />
+            <ellipse class="egg-b" cx="20.2" cy="13.8" rx="4.4" ry="5.6" />
+            <path class="nest" d="M3 17.5h26c-.6 6.4-6.2 10.5-13 10.5S3.6 23.9 3 17.5Z" />
+            <path class="weave" d="M6 21.2c6.4 1.9 13.6 1.9 20 0M8.6 24.6c4.6 1.2 10.2 1.2 14.8 0" />
+          </svg>
+          Task Nest
+        </span>
+        <h1>Welcome back</h1>
+        <p class="sub">Log in to pick up where you left off.</p>
+        <form id="auth-form" data-endpoint="/api/auth/login" novalidate>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" autofocus />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input class="input" id="password" name="password" type="password" autocomplete="current-password" />
+              <button class="reveal" type="button" aria-pressed="false" aria-controls="password">Show</button>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Log in</button>
+        </form>
+        <p class="auth-switch">New to Task Nest? <a href="/signup">Create an account</a></p>
+      </div>
+    </main>
+    <script src="/auth.js"></script>
+  </body>
+</html>
