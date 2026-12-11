@@ -633,7 +633,11 @@ document.querySelectorAll('.nav-btn[data-view]').forEach((b) => b.addEventListen
 // The add bar's date field stays collapsed to an icon until a date is chosen.
 const dueInput = $('new-item-due');
 const syncDuePill = () => dueInput.closest('.date-pill').classList.toggle('has-date', !!dueInput.value);
-dueInput.addEventListener('change', syncDuePill);
+dueInput.addEventListener('change', () => {
+  syncDuePill();
+  // Return to the text box so Enter adds the item straight after picking a date.
+  if (dueInput.value) $('new-item-text').focus();
+});
 dueInput.closest('.date-pill').addEventListener('click', (e) => {
   if (e.target === dueInput && dueInput.value) return;
   e.preventDefault();
